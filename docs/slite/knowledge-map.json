@@ -16,7 +16,7 @@
       ]
     },
     {
-      "id": "new-notes-list",
+      "id": "RAueqFhnSuWir4",
       "title": "Notes list",
       "about": "The list of notes: what each item shows, the order, and opening a note",
       "paths": [
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "new-note-editor",
+      "id": "KvuS5H1vJ1Pfgs",
       "title": "Note editor",
       "about": "Writing, editing and deleting a note in the editor",
       "paths": [
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "id": "new-saving-notes",
+      "id": "gePAxTG_SbJsWP",
       "title": "Saving notes",
       "about": "How notes are saved in the browser (localStorage) and what happens when saving fails",
       "paths": [
