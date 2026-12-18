@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "slite-docs-flow": {
+      "source": {
+        "source": "github",
+        "repo": "sunkaramahesh09/slite-docs-flow"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "slite-docs-flow@slite-docs-flow": true
+  }
+}
