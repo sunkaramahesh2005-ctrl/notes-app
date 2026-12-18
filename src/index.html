@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Notes</h1>
+        <button type="button" id="new-note" class="primary">New note</button>
+      </div>
+      <ul id="notes-list" class="notes-list" aria-label="Notes"></ul>
+      <p id="notes-empty" class="empty" hidden>No notes yet.</p>
+    </aside>
+
+    <main class="editor">
+      <p id="editor-empty" class="empty">Select a note or create a new one.</p>
+      <form id="editor-form" hidden>
+        <input id="note-title" type="text" placeholder="Title" aria-label="Title" autocomplete="off">
+        <textarea id="note-body" placeholder="Write your note…" aria-label="Note text"></textarea>
+        <div class="editor-footer">
+          <span id="save-status" aria-live="polite"></span>
+          <button type="button" id="delete-note" class="danger">Delete</button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="notes-list.js"></script>
+  <script src="editor.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

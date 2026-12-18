@@ -8,9 +8,35 @@
     {
       "id": "Uz_QUdJ60iGcwj",
       "title": "Overview",
-      "about": "What notes-app is, who it is for, its parts (notes list, editor, search box, localStorage saving) and how to run it",
+      "about": "What notes-app is, who it is for, its parts (notes list, editor, search box, localStorage saving), how they fit together and how to run it",
       "paths": [
-        "src/index.html"
+        "src/index.html",
+        "src/app.js",
+        "src/style.css"
+      ]
+    },
+    {
+      "id": "new-notes-list",
+      "title": "Notes list",
+      "about": "The list of notes: what each item shows, the order, and opening a note",
+      "paths": [
+        "src/notes-list.js"
+      ]
+    },
+    {
+      "id": "new-note-editor",
+      "title": "Note editor",
+      "about": "Writing, editing and deleting a note in the editor",
+      "paths": [
+        "src/editor.js"
+      ]
+    },
+    {
+      "id": "new-saving-notes",
+      "title": "Saving notes",
+      "about": "How notes are saved in the browser (localStorage) and what happens when saving fails",
+      "paths": [
+        "src/storage.js"
       ]
     }
   ],
